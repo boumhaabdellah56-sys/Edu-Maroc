@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07151c">
+  <meta name="description" content="Edu Maroc - منصتك لتنظيم الدراسة وتلخيص الدروس ومتابعة وقتك الدراسي.">
+  <title>Edu Maroc | دروسك ومراجعتك</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark" aria-label="شعار كتاب Edu Maroc">
+      <svg viewBox="0 0 48 48" role="img" aria-hidden="true"><path d="M7 10.5c7-2.2 12.7-.9 17 3.2v26c-4.3-4.1-10-5.4-17-3.2z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M41 10.5c-7-2.2-12.7-.9-17 3.2v26c4.3-4.1 10-5.4 17-3.2z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M11 17c4-.8 7-.2 10 1.5M11 23c4-.8 7-.2 10 1.5M37 17c-4-.8-7-.2-10 1.5M37 23c-4-.8-7-.2-10 1.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </div><div><b>Edu Maroc</b><small>منصتك نحو النجاح</small></div></div>
+      <div class="profile"><div class="avatar">🎓</div><div><b>مرحبا بالتلميذ</b><small>الأولى باكالوريا</small></div></div>
+      <nav>
+        <button class="nav-link active" data-page="dashboard">⌂ <span>الرئيسية</span></button>
+        <button class="nav-link" data-page="timer">◷ <span>الكرونو والمؤقت</span></button>
+        <button class="nav-link" data-page="tasks">☑ <span>المهام والواجبات</span></button>
+        <button class="nav-link" data-page="notes">✎ <span>ملاحظاتي</span></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span> مساحة الدراسة ديالك</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar neo-topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+        <div class="greeting"><span class="eyebrow">مساحة التعلم الخاصة بك</span><h1 id="pageTitle">مرحبا بك في Edu Maroc</h1></div>
+        <div class="top-search"><span>⌕</span><input id="dashboardSearch" type="search" placeholder="ابحث عن درس أو مادة..." aria-label="بحث"></div>
+        <div class="top-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="تفعيل وضع الليل" title="تفعيل وضع الليل">🌙 <span>وضع الليل</span></button><button class="icon-action" type="button" aria-label="الإشعارات">♧</button><div class="user-chip"><div class="user-avatar">🎓</div><div><b>التلميذ</b><small>الأولى باكالوريا</small></div></div><div class="clock-chip"><span>◷</span><b id="liveClock">--:--:--</b></div></div>
+      </header>
+
+      <section class="page active" id="dashboard">
+        <div class="neo-dashboard">
+          <div class="neo-main-column">
+            <div class="neo-welcome"><div><span class="welcome-tag">✦ تقدمك الدراسي</span><h2>كل يوم فرصة جديدة للنجاح</h2><p>نظم وقتك، تابع تقدمك، وراجع دروسك مع Edu Maroc.</p><button class="primary-btn" data-go="timer">ابدأ جلسة المراجعة ←</button></div><div class="welcome-emblem">✦<span>📚</span></div></div>
+            <div class="neo-stats-row">
+              <article class="neo-stat"><div class="neo-stat-head"><span>وقت الدراسة</span><i>◷</i></div><strong id="studyTotal">00:00</strong><small>الوقت المسجل اليوم</small><div class="sparkline green-line"><svg viewBox="0 0 180 48" preserveAspectRatio="none"><path d="M0 42 C18 36 20 18 36 26 S55 41 70 18 S90 32 108 14 S130 28 145 8 S165 19 180 2"/></svg></div></article>
+              <article class="neo-stat"><div class="neo-stat-head"><span>المهام المكتملة</span><i>✓</i></div><strong id="taskTotal">0</strong><small>واصل التقدم ديالك</small><div class="sparkline purple-line"><svg viewBox="0 0 180 48" preserveAspectRatio="none"><path d="M0 40 C16 38 20 20 38 29 S58 36 75 18 S92 31 110 12 S130 22 148 9 S165 14 180 1"/></svg></div></article>
+            </div>
+            <div class="neo-section-title"><div><h2>تقدم المواد</h2><p>نظرة سريعة على المراجعة ديالك</p></div><span>هذا الأسبوع⌄</span></div>
+            <div class="subject-progress-grid">
+              <article class="subject-progress"><div class="subject-progress-top"><b>الرياضيات</b><span>أسبوعي⌄</span></div><div class="ring ring-green" style="--progress:72%"><span>72%</span></div><small>عمل ممتاز!</small><div class="progress-track"><i style="width:72%"></i></div></article>
+              <article class="subject-progress"><div class="subject-progress-top"><b>الفيزياء والكيمياء</b><span>أسبوعي⌄</span></div><div class="ring ring-purple" style="--progress:58%"><span>58%</span></div><small>استمر في التقدم</small><div class="progress-track purple-track"><i style="width:58%"></i></div></article>
+              <article class="subject-progress"><div class="subject-progress-top"><b>علوم الحياة والأرض</b><span>أسبوعي⌄</span></div><div class="ring ring-pink" style="--progress:43%"><span>43%</span></div><small>بداية جيدة!</small><div class="progress-track pink-track"><i style="width:43%"></i></div></article>
+            </div>
+            <article class="neo-chart-card"><div class="neo-section-title"><div><h2>التقدم الشهري</h2><p>تطور نشاطك الدراسي خلال الأشهر</p></div><span>كل الإنجازات⌄</span></div><div class="chart-y-labels"><span>100%</span><span>80%</span><span>60%</span><span>40%</span><span>20%</span><span>0%</span></div><div class="monthly-chart"><svg viewBox="0 0 720 190" preserveAspectRatio="none" role="img" aria-label="رسم بياني توضيحي للتقدم الشهري"><defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a34be8" stop-opacity=".85"/><stop offset="1" stop-color="#a34be8" stop-opacity=".08"/></linearGradient></defs><path class="chart-gridline" d="M0 15H720 M0 52H720 M0 89H720 M0 126H720 M0 163H720"/><path class="chart-area" d="M0 165 C20 156 22 140 42 147 S62 110 82 125 S103 139 122 107 S145 120 164 99 S185 110 204 87 S225 100 245 81 S267 92 286 67 S307 85 327 70 S347 88 367 54 S389 75 409 60 S430 76 450 46 S472 66 490 43 S510 59 531 34 S552 56 572 29 S592 48 612 21 S633 38 653 16 S682 29 720 4 L720 180 L0 180Z"/><path class="chart-line" d="M0 165 C20 156 22 140 42 147 S62 110 82 125 S103 139 122 107 S145 120 164 99 S185 110 204 87 S225 100 245 81 S267 92 286 67 S307 85 327 70 S347 88 367 54 S389 75 409 60 S430 76 450 46 S472 66 490 43 S510 59 531 34 S552 56 572 29 S592 48 612 21 S633 38 653 16 S682 29 720 4"/></svg><div class="chart-months"><span>يناير</span><span>فبراير</span><span>مارس</span><span>أبريل</span><span>ماي</span><span>يونيو</span><span>يوليوز</span><span>غشت</span><span>شتنبر</span><span>أكتوبر</span><span>نونبر</span><span>دجنبر</span></div></div></article>
+            <div class="neo-bottom-row"><article class="panel neo-task-panel"><div class="panel-head"><div><h3>خطة اليوم</h3><p>المهام التي أضفتها</p></div><button class="text-btn" data-go="tasks">عرض الكل ←</button></div><div id="todayTasks" class="task-preview"><div class="empty-state">ما كايناش مهام دابا. زِد أول مهمة ديالك!</div></div></article><article class="panel quote-panel"><div class="quote-symbol">❝</div><h3>نصيحة اليوم</h3><p id="dailyTip">قسم الدرس إلى أجزاء صغيرة، وراجع كل جزء قبل الانتقال إلى التالي.</p><span>خطوة بخطوة نحو النجاح 🌱</span></article></div>
+          </div>
+          <aside class="neo-side-column">
+            <article class="neo-period-card"><div><span>▣</span><div><b>فترة المراجعة</b><small id="todayDate">--</small></div></div><span>⌄</span></article>
+            <article class="neo-calendar"><div class="neo-side-heading"><b>تقويم الدراسة</b><span>‹　دجنبر 2026　›</span></div><div class="calendar-grid"><b>أح</b><b>إث</b><b>ثلا</b><b>أر</b><b>خم</b><b>جم</b><b>سب</b><span>29</span><span>30</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><strong>8</strong><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>1</span><span>2</span></div><small class="calendar-legend"><i></i> أيام المراجعة　 <i></i> اليوم</small></article>
+            <article class="neo-exams"><div class="neo-side-heading"><b>الاختبارات القادمة</b><button class="text-btn" data-go="tasks">عرض الكل</button></div><div class="exam-row"><span class="exam-date green-date">12<br><small>يناير</small></span><div><b>اختبار الرياضيات</b><small>مراجعة الدوال</small></div><span>›</span></div><div class="exam-row"><span class="exam-date purple-date">15<br><small>يناير</small></span><div><b>اختبار الفيزياء</b><small>الحركة والطاقة</small></div><span>›</span></div><div class="exam-row"><span class="exam-date pink-date">18<br><small>يناير</small></span><div><b>اختبار علوم الحياة والأرض</b><small>مراجعة الدرس</small></div><span>›</span></div><div class="exam-row"><span class="exam-date gold-date">21<br><small>يناير</small></span><div><b>اختبار اللغة الفرنسية</b><small>Compréhension</small></div><span>›</span></div></article>
+            <article class="neo-schedule"><b>جدول المراجعة</b><div><span>◷</span><p><strong>حصة الرياضيات</strong><small>اليوم · 16:30</small></p><em>16:30</em></div><button class="primary-btn" data-go="timer">ابدأ جلسة التركيز</button></article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page" id="timer">
+        <div class="section-heading"><div><h2>الكرونو والمؤقت</h2><p>نظم حصص المراجعة وخذ استراحات منتظمة.</p></div></div>
+        <div class="timer-grid">
+          <article class="panel stopwatch"><span class="timer-label">⏱ كرونو الدراسة</span><div class="stopwatch-time" id="stopwatchDisplay">00:00:00</div><p>سجل الوقت اللي قضيتي في المراجعة</p><div class="timer-controls"><button class="primary-btn" id="startStopwatch">ابدأ</button><button class="soft-btn" id="resetStopwatch">إعادة</button></div><small id="stopwatchStatus">متوقف</small></article>
+          <article class="panel pomodoro"><span class="timer-label">🍅 مؤقت التركيز</span><div class="mode-switch"><button class="mode-btn active" data-min="25">تركيز 25 د</button><button class="mode-btn" data-min="5">راحة 5 د</button><button class="mode-btn" data-min="15">راحة 15 د</button></div><div class="countdown" id="countdownDisplay">25:00</div><p id="timerModeLabel">وقت التركيز</p><div class="timer-controls"><button class="primary-btn" id="startCountdown">ابدأ</button><button class="soft-btn" id="resetCountdown">إعادة</button></div><small id="countdownStatus">جاهز للبداية</small></article>
+        </div>
+      </section>
+
+      <section class="page" id="tasks">
+        <div class="section-heading"><div><h2>المهام والواجبات</h2><p>كتب المهام ديالك وتتبع شنو كملتي.</p></div></div>
+        <article class="panel">
+          <form id="taskForm" class="add-task-form"><input id="taskInput" type="text" placeholder="مثلاً: مراجعة درس الدوال..." required><select id="taskSubject"><option>الرياضيات</option><option>الفيزياء والكيمياء</option><option>علوم الحياة والأرض</option><option>الفرنسية</option><option>العربية</option><option>الإنجليزية</option><option>أخرى</option></select><button class="primary-btn" type="submit">+ أضف المهمة</button></form>
+          <div class="task-list-head"><h3>قائمة المهام</h3><span id="taskCountLabel">0 مهام</span></div><div id="taskList" class="task-list"><div class="empty-state">ما زال ما ضفتي حتى مهمة.</div></div>
+        </article>
+      </section>
+
+      <section class="page" id="notes">
+        <div class="section-heading"><div><h2>ملاحظاتي</h2><p>سجل الأفكار المهمة والملاحظات ديالك.</p></div></div>
+        <article class="panel notes-panel"><label for="notesArea">دفتر الملاحظات</label><textarea id="notesArea" rows="15" placeholder="كتب هنا الملاحظات ديالك..."></textarea><div class="notes-footer"><span id="saveStatus">الملاحظات كتتحفظ تلقائياً على هذا الجهاز.</span><button class="soft-btn" id="clearNotes">مسح الملاحظات</button></div></article>
+      </section>
+
+      <footer>© 2026 Edu Maroc <span>صُنع لمساعدة التلاميذ على التعلم والتنظيم 💚</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
